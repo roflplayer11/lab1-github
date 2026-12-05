@@ -1,2 +1,10 @@
 # lab1-github
-Sarcina practica TIII.4.2 - exercitii GitHub
+
+Repository creat pentru Sarcina practică TIII.4.2 – Exerciții pentru învățarea GitHub.
+
+Autor: Ieșeanu Veaceslav, grupa IT-2601, Universitatea Tehnică a Moldovei.
+
+## Conținut
+
+- `README.md` – descrierea repository-ului
+- `info.txt` – fișier text adăugat la exercițiul 5
