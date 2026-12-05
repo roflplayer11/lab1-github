@@ -1,0 +1,6 @@
+Informații despre laborator
+===========================
+Disciplina: Tehnologii informaționale
+Sarcina: TIII.4.2 - Exerciții pentru învățarea GitHub
+Student: Ieșeanu Veaceslav, grupa IT-2601
+Fișierul a fost creat local și trimis în GitHub cu git push.
